@@ -7,7 +7,7 @@ Staff engineer and tech lead of the Weights & Biases SDK team at CoreWeave. Reco
 <table>
 <tr><td width="74"><img src="img/chip.svg" alt="" width="48"></td><td><b><a href="https://github.com/wandb/wandb/tree/main/core">wandb-core</a></b><br>The Go engine inside the W&amp;B SDK. I am one of its core developers.</td></tr>
 <tr><td width="74"><img src="img/term.svg" alt="" width="48"></td><td><b><a href="https://github.com/wandb/wandb/tree/main/core/internal/leet">LEET</a></b><br>A terminal UI for W&amp;B runs, with scriptable verbs that coding agents use to check on training.</td></tr>
-<tr><td width="74"><img src="img/pulse.svg" alt="" width="48"></td><td><b><a href="https://github.com/wandb/wandb/tree/main/core/internal/monitor">System metrics</a></b><br>GPU and TPU monitoring in Go and Rust.</td></tr>
+<tr><td width="74"><img src="img/pulse.svg" alt="" width="48"></td><td><b><a href="https://github.com/wandb/wandb/tree/main/symon">wandb-symon</a></b><br>Powers the system metrics collection of W&amp;B: GPUs, TPUs and the rest. Now mostly Rust.</td></tr>
 </table>
 
 <img src="img/tab-spacecraft.svg" alt="Spacecraft" height="30">
